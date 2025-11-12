@@ -1,18 +1,47 @@
-import { defineConfig, globalIgnores } from "eslint/config";
-import nextVitals from "eslint-config-next/core-web-vitals";
-import nextTs from "eslint-config-next/typescript";
+import { dirname } from 'path'
+import { fileURLToPath } from 'url'
+import { FlatCompat } from '@eslint/eslintrc'
+import { defineConfig, globalIgnores } from 'eslint/config'
 
-const eslintConfig = defineConfig([
+const filename = fileURLToPath(import.meta.url)
+const dirName = dirname(filename)
+
+const compat = new FlatCompat({
+  baseDirectory: dirName,
+})
+
+const defineConfig = [
   ...nextVitals,
   ...nextTs,
-  // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
+    '.next/**',
+    'out/**',
+    'build/**',
+    'next-env.d.ts',
   ]),
-]);
+  ...compat.extends(
+    'next',
+    // 'airbnb',
+    'prettier',
+    'next/typescript',
+    'next/core-web-vitals',
+    'plugin:prettier/recommended'
+  ),
+  ...compat.plugins('prettier'),
+  {
+    rules: {
+      'import/extensions': 'off',
+      'no-nested-ternary': 'warn',
+      'react/require-default-props': 'off', // let it handle by TypeScript
+      'import/prefer-default-export': 'off',
+      'react/jsx-filename-extension': 'off',
+      'react/jsx-props-no-spreading': 'off',
+      'import/no-extraneous-dependencies': 'warn',
+      '@typescript-eslint/no-explicit-any': 'warn',
+      'react/function-component-definition': 'off',
+    },
+  },
+]
 
-export default eslintConfig;
+export default defineConfig

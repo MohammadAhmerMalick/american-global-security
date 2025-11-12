@@ -19,7 +19,10 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@/utils": ["./frontend/utils"],
+      "@/icons/*": ["./frontend/icons/*"],
+      "@/components/*": ["./frontend/components/*"]
     }
   },
   "include": [
