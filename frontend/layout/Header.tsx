@@ -1,7 +1,7 @@
 import Link from 'next/link'
+import Image from 'next/image'
 
 import Button from '@/components/common/Button'
-import Image from 'next/image'
 
 const links = [
   { name: 'Home', link: '#' },
