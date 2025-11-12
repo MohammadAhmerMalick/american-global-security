@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { Sora } from 'next/font/google'
 
+import Header from '@/frontend/layout/Header'
+
 import './globals.css'
 
 const sora = Sora({
@@ -23,7 +25,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en light">
-      <body className={`${sora.className} antialiased`}></body>
+      <body className={`${sora.className} antialiased`}>
+        <Header /> {children}
+      </body>
     </html>
   )
 }
