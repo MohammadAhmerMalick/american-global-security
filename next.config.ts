@@ -11,6 +11,13 @@ const nextConfig: NextConfig = {
         pathname: '/**',
         search: '',
       },
+      {
+        protocol: 'https',
+        hostname: 'americanglobalsecurity.com',
+        port: '',
+        pathname: '/**',
+        search: '',
+      },
     ],
   },
 }
