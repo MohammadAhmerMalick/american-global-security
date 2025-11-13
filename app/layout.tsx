@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     'Security Guard Company Los Angeles - Get 24/7 professional security guard services in Los Angeles, CA, to ensure the safety of your people, businesses & assets.',
   colorScheme: 'light',
   openGraph: {
-    url: '/',
+    url: 'https://www.mohammadahmermalick.com/',
     type: 'article',
   },
   alternates: {
-    canonical: '/',
+    canonical: 'https://www.mohammadahmermalick.com/',
   },
 }
 
