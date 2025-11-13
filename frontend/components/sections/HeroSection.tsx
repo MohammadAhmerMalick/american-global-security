@@ -7,17 +7,18 @@ const HeroSection = () => {
   return (
     <section className="relative min-h-[600px] w-dvw md:h-dvh">
       <video
-        autoPlay
-        muted
         loop
+        muted
+        autoPlay
+        playsInline
         className="absolute inset-0 h-full w-full object-cover"
       >
         <source
           src="https://americanglobalsecurity.com/wp-content/uploads/2025/07/videoplayback.webm"
-          type="video/mp4"
+          type="video/webm"
         />
-        Your browser does not support the video tag.
       </video>
+
       <div className="absolute inset-0 bg-linear-to-r from-black/60 to-black/60 md:from-black/90 md:to-transparent">
         <Container className="grid h-full items-center pt-24 text-white md:pt-10 lg:grid-cols-[700px_auto]">
           <div className="text-center md:text-left">
