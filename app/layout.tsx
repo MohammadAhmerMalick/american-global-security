@@ -4,6 +4,7 @@ import { Sora } from 'next/font/google'
 import Header from '@/frontend/layout/Header'
 
 import './globals.css'
+import { classnames } from '@/frontend/utils'
 
 const sora = Sora({
   display: 'swap',
@@ -24,9 +25,15 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en light">
-      <body className={`${sora.className} antialiased`}>
-        <Header /> {children}
+    <html lang="en ">
+      <body
+        className={classnames(
+          sora.className,
+          'max-w-dvw overflow-x-hidden antialiased'
+        )}
+      >
+        <Header />
+        <main>{children}</main>
       </body>
     </html>
   )
