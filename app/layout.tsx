@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import { Sora } from 'next/font/google'
 
+import { classnames } from '@/frontend/utils'
+import Footer from '@/frontend/layout/Footer'
 import Header from '@/frontend/layout/Header'
 
 import './globals.css'
-import { classnames } from '@/frontend/utils'
 
 const sora = Sora({
   display: 'swap',
@@ -34,6 +35,7 @@ export default function RootLayout({
       >
         <Header />
         <main>{children}</main>
+        <Footer />
       </body>
     </html>
   )
