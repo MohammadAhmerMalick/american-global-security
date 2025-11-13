@@ -3,6 +3,7 @@ import FaqsSection from '@/frontend/components/sections/FaqsSection'
 import BlogsSection from '@/frontend/components/sections/BlogsSection'
 import ClientsSliderSection from '@/components/sections/ClientsSliderSection'
 import TopRankedAboutSection from '@/components/sections/TopRankedAboutSection'
+import WhyChooseUsSection from '@/frontend/components/sections/WhyChooseUsSection'
 import SecurityGuardTeamUnmatched from '@/components/sections/SecurityGuardTeamUnmatched'
 import SecurityGuardServicesSection from '@/components/sections/SecurityGuardServicesSection'
 
@@ -14,8 +15,9 @@ export default function Home() {
       <TopRankedAboutSection />
       <SecurityGuardServicesSection />
       <SecurityGuardTeamUnmatched />
-      <BlogsSection />
+      <WhyChooseUsSection />
       <FaqsSection />
+      <BlogsSection />
     </div>
   )
 }

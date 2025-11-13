@@ -20,7 +20,7 @@ const NavLink = ({ name, link }: { name: string; link: string }) => {
 const Header = () => {
   return (
     <header>
-      <nav className="fixed start-0 top-0 z-20 w-full border-b border-gray-200 bg-white dark:border-gray-600 dark:bg-gray-900">
+      <nav className="shadow-primary/10 fixed start-0 top-0 z-50 w-full border-b border-gray-200 bg-white shadow-lg dark:border-gray-600 dark:bg-gray-900">
         <div className="max-w-8xl mx-auto flex flex-wrap items-center justify-between p-4">
           <span className="flex items-center space-x-3 rtl:space-x-reverse">
             <Image

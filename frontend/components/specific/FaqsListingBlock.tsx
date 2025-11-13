@@ -12,11 +12,7 @@ const FaqsListingBlock = async ({ data }: Props) => {
   return (
     <div className="space-y-6">
       {data.map(({ question, answer, id }, i) => (
-        <Accordion
-          key={id}
-          defaultExpanded={!i}
-          heading={`Q${i + 1}: ${question}`}
-        >
+        <Accordion key={id} heading={`Q${i + 1}: ${question}`}>
           {answer}
         </Accordion>
       ))}

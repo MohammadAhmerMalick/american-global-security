@@ -19,12 +19,12 @@ interface List {
 
 const List = ({ text, Icon }: List) => (
   <li className="flex cursor-pointer items-center gap-2">
-    {Icon && <Icon />} {text}
+    {Icon && <Icon className='w-8' />} {text}
   </li>
 )
 
 const Heading = ({ children }: { children: ReactNode }) => (
-  <h4 className="mt-2 text-xl font-medium md:mt-8">{children}</h4>
+  <h4 className="mt-2 text-xl font-medium md:mt-0">{children}</h4>
 )
 const socialLinks: SocialLinksType = {
   x: '',
