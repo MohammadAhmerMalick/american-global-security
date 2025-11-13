@@ -18,6 +18,13 @@ export const metadata: Metadata = {
   description:
     'Security Guard Company Los Angeles - Get 24/7 professional security guard services in Los Angeles, CA, to ensure the safety of your people, businesses & assets.',
   colorScheme: 'light',
+  openGraph: {
+    url: '/',
+    type: 'article',
+  },
+  alternates: {
+    canonical: '/',
+  },
 }
 
 export default function RootLayout({
