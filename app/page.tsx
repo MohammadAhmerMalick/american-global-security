@@ -1,5 +1,6 @@
 import HeroSection from '@/components/sections/HeroSection'
 import FaqsSection from '@/frontend/components/sections/FaqsSection'
+import BlogsSection from '@/frontend/components/sections/BlogsSection'
 import ClientsSliderSection from '@/components/sections/ClientsSliderSection'
 import TopRankedAboutSection from '@/components/sections/TopRankedAboutSection'
 import SecurityGuardTeamUnmatched from '@/components/sections/SecurityGuardTeamUnmatched'
@@ -13,6 +14,7 @@ export default function Home() {
       <TopRankedAboutSection />
       <SecurityGuardServicesSection />
       <SecurityGuardTeamUnmatched />
+      <BlogsSection />
       <FaqsSection />
     </div>
   )

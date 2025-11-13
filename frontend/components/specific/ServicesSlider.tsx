@@ -5,6 +5,8 @@ import { FaArrowRight } from 'react-icons/fa6'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Pagination, Autoplay } from 'swiper/modules'
 
+import Card2 from '@/components/common/Card'
+
 import 'swiper/css'
 import 'swiper/css/pagination'
 
@@ -15,8 +17,8 @@ type CardProps = {
 }
 
 const Card = ({ title, Icon, description }: CardProps) => (
-  <div className="group hover:shadow-primary/20 relative flex min-h-96 flex-col justify-between gap-6 overflow-hidden rounded-xl bg-white p-8 duration-500 hover:shadow-xl">
-    <div className="relative z-10">
+  <Card2 className="group relative flex min-h-96 flex-col justify-between gap-6 bg-white">
+    <div className="relative z-20">
       <div className="border-primary/10 mb-4 flex items-center justify-between border-b pb-4 duration-500 group-hover:border-white/20">
         <h4 className="text-xl font-semibold text-black duration-500 group-hover:text-white">
           {title}
@@ -38,8 +40,12 @@ const Card = ({ title, Icon, description }: CardProps) => (
       {Icon}
     </div>
 
+    <span className="absolute right-6 bottom-6 z-10 text-7xl opacity-10">
+      {Icon}
+    </span>
+
     <div className="from-primary absolute inset-0 top-full h-full w-full rounded-xl bg-linear-to-r to-blue-400 duration-500 group-hover:top-0" />
-  </div>
+  </Card2>
 )
 
 type Props = {

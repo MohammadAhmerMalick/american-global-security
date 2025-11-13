@@ -39,7 +39,7 @@ const Footer = () => {
   return (
     <footer className="bg-primary relative mt-4 overflow-hidden">
       <div className="bg-primary-light py-2">
-        <Container className="mx-auto max-w-6xl!">
+        <Container>
           <NewsletterBarForm />
         </Container>
       </div>
@@ -53,7 +53,7 @@ const Footer = () => {
                 alt="AGS"
                 width={160}
                 height={56}
-                className="h-full w-[160px] object-cover object-top"
+                className="h-full w-40 object-cover object-top"
                 style={{
                   filter: 'brightness(29.5) contrast(4.5)',
                 }}
@@ -142,13 +142,13 @@ const Footer = () => {
         alt="AGS"
         width={600}
         height={600}
-        className="absolute -bottom-10 right-10 w-[600px] opacity-5"
+        className="absolute right-10 -bottom-10 w-[600px] opacity-5"
         style={{
           filter: 'brightness(29.5) contrast(4.5)',
         }}
       />
 
-      <GiCheckedShield className="absolute left-20 bottom-0 z-0 size-96 text-white opacity-5" />
+      <GiCheckedShield className="absolute bottom-0 left-20 z-0 size-96 text-white opacity-5" />
     </footer>
   )
 }
