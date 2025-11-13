@@ -38,3 +38,5 @@ strong {
 .swiper-pagination-bullet-active {
   @apply bg-primary;
 }
+
+@import '../frontend/styles/modal.css';

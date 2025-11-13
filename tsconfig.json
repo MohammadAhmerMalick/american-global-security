@@ -21,6 +21,7 @@
     "paths": {
       "@/*": ["./*"],
       "@/utils": ["./frontend/utils"],
+      "@/hooks/*": ["./frontend/hooks/*"],
       "@/icons/*": ["./frontend/icons/*"],
       "@/components/*": ["./frontend/components/*"]
     }

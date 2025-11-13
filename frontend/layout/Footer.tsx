@@ -19,7 +19,7 @@ interface List {
 
 const List = ({ text, Icon }: List) => (
   <li className="flex cursor-pointer items-center gap-2">
-    {Icon && <Icon className='w-8' />} {text}
+    {Icon && <Icon className="w-8" />} {text}
   </li>
 )
 
@@ -45,7 +45,7 @@ const Footer = () => {
       </div>
 
       <Container className="relative z-10 pt-10! text-white">
-        <div className="mb-4 grid gap-4 md:grid-cols-4">
+        <div className="mb-4 grid gap-8 md:grid-cols-2 xl:grid-cols-4">
           <div className="space-y-4">
             <div className="h-14 overflow-hidden">
               <Image
@@ -60,14 +60,15 @@ const Footer = () => {
               />
             </div>
             <p className="space-y-4 leading-[30px] text-neutral-200">
-              American Global Security is fully committed to prioritizing our
-              clients’ safety above everything else. Our security guard services
-              are highly trusted and reliable, which makes us a
-              market-dominating security guard company in Los Angeles,
-              California
+              American Global Security aims to place the bar high for personal
+              protection solutions in California by using advanced methods,
+              acquiring the greatest of expectations for our personnel with
+              hands-on management and training. Our business is led by
+              professionals in the field of security who are devoted to helping
+              personal homeowners and enterprises.
             </p>
           </div>
-          <div className="space-y-4">
+          <div className="space-y-4 xl:pl-20">
             <Heading>Our Company</Heading>
             <ul className="space-y-2 text-neutral-200">
               {[
@@ -138,11 +139,11 @@ const Footer = () => {
       </Container>
 
       <Image
-        src="https://cdn-hgnnl.nitrocdn.com/YGkiZkJkaEiaIKxAeASAcKxQDUAEWNoj/assets/images/optimized/rev-a78c886/americanglobalsecurity.com/wp-content/uploads/2023/04/LOGO-AGS.webp"
         alt="AGS"
         width={600}
         height={600}
-        className="absolute right-10 -bottom-10 w-[600px] opacity-5"
+        className="absolute right-10 -bottom-10 hidden w-[600px] opacity-5 lg:block"
+        src="https://cdn-hgnnl.nitrocdn.com/YGkiZkJkaEiaIKxAeASAcKxQDUAEWNoj/assets/images/optimized/rev-a78c886/americanglobalsecurity.com/wp-content/uploads/2023/04/LOGO-AGS.webp"
         style={{
           filter: 'brightness(29.5) contrast(4.5)',
         }}
