@@ -1,14 +1,14 @@
 'use client'
 
 import Image from 'next/image'
-import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay } from 'swiper/modules'
+import { Swiper, SwiperSlide } from 'swiper/react'
 
 import 'swiper/css'
 
 const ClientsSliderSection = () => {
   return (
-    <div className="py-12">
+    <section className="py-6 md:py-12">
       <Swiper
         loop
         dir="ltr"
@@ -45,7 +45,7 @@ const ClientsSliderSection = () => {
             </SwiperSlide>
           ))}
       </Swiper>
-    </div>
+    </section>
   )
 }
 

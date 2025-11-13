@@ -18,7 +18,7 @@ const SectionHeading = ({
   return (
     <Tag
       className={classnames(
-        'text-primary text-2xl font-medium md:text-4xl/snug',
+        'text-primary text-xl font-medium md:text-4xl/snug',
         className
       )}
     >

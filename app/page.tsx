@@ -9,7 +9,7 @@ import SecurityGuardServicesSection from '@/components/sections/SecurityGuardSer
 
 export default function Home() {
   return (
-    <div className="space-y-12">
+    <div className="space-y-6 md:space-y-12">
       <HeroSection />
       <ClientsSliderSection />
       <TopRankedAboutSection />

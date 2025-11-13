@@ -93,10 +93,10 @@ type ItemCardProps = {
 const ItemCard = ({ title, description, Icon }: ItemCardProps) => {
   return (
     <Card className="group relative flex flex-col justify-between gap-6 bg-white text-left">
-      <div className="relative z-20 grid grid-cols-[100px_auto] items-center gap-4">
-        <div>{Icon}</div>
-        <div>
-          <div className="border-primary/10 mb-4 flex items-center justify-between border-b pb-4 duration-500 group-hover:border-white/20">
+      <div className="relative z-20 grid items-center gap-4 sm:grid-cols-[100px_auto]">
+        <div className="max-w-32 min-w-20 mx-auto sm:m-0">{Icon}</div>
+        <div className="text-center sm:text-left">
+          <div className="border-primary/10 mb-4 border-b pb-4 duration-500 group-hover:border-white/20">
             <h4 className="text-primary text-xl font-semibold duration-500 group-hover:text-white">
               {title}
             </h4>
@@ -118,7 +118,7 @@ const ItemCard = ({ title, description, Icon }: ItemCardProps) => {
 
 const WhyChooseUsSection = () => {
   return (
-    <section className="bg-primary-light py-12">
+    <section className="bg-primary-light py-6 md:py-12">
       <Container className="text-center">
         <SectionHeading>
           WHY CHOOSE AMERICAN GLOBAL SECURITY GUARD COMPANY
@@ -129,7 +129,7 @@ const WhyChooseUsSection = () => {
           get the best results.
         </p>
 
-        <div className="mt-8 grid grid-cols-2 gap-6">
+        <div className="mt-8 grid gap-4 md:gap-6 lg:grid-cols-2">
           {items.map((item) => (
             <ItemCard key={item.title} {...item} />
           ))}

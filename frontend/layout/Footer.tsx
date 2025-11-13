@@ -37,8 +37,8 @@ const socialLinks: SocialLinksType = {
 
 const Footer = () => {
   return (
-    <footer className="bg-primary relative mt-4 overflow-hidden">
-      <div className="bg-primary-light py-2">
+    <footer className="bg-primary relative   overflow-hidden">
+      <div className="bg-primary-light py-2 border-t border-primary/20">
         <Container>
           <NewsletterBarForm />
         </Container>

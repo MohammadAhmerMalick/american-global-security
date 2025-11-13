@@ -6,8 +6,8 @@ import SectionHeading from '@/components/common/SectionHeading'
 
 const SecurityGuardTeamUnmatched = () => {
   return (
-    <section>
-      <Container className="grid grid-cols-[auto_500px] gap-8">
+    <section className="py-6 md:md:py-12">
+      <Container className="flex grid-cols-[auto_500px] flex-col-reverse gap-8 lg:grid">
         <div className="space-y-4">
           <SectionHeading>
             What Makes Our Los Angeles Security Guard Team Unmatched?
@@ -82,9 +82,9 @@ const SecurityGuardTeamUnmatched = () => {
         <Image
           width={600}
           height={600}
-          src="https://americanglobalsecurity.com/wp-content/uploads/2023/05/AGS-april-shoot-2021-37-1638x2048-1-1-819x1024.webp"
           alt="Professional security guard in Los Angeles"
-          className="h-auto w-full rounded-lg object-cover"
+          className="mx-auto h-auto w-full max-w-2xl rounded-lg object-cover"
+          src="https://americanglobalsecurity.com/wp-content/uploads/2023/05/AGS-april-shoot-2021-37-1638x2048-1-1-819x1024.webp"
         />
       </Container>
     </section>

@@ -1,4 +1,5 @@
 import { FaGun } from 'react-icons/fa6'
+import { FaArrowRight } from 'react-icons/fa'
 import { BsPersonStanding } from 'react-icons/bs'
 import { GiPoliceCar, GiPoliceOfficerHead, GiWatchtower } from 'react-icons/gi'
 
@@ -60,19 +61,21 @@ const data = [
 
 const SecurityGuardServicesSection = () => {
   return (
-    <section className="bg-primary-light py-12">
+    <section className="bg-primary-light py-6 md:py-12">
       <Container>
-        <div className="flex items-center justify-between gap-4">
+        <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
           <hgroup className="space-y-1">
             <SectionHeading>Our Security Guard Services</SectionHeading>
-            <SectionHeading headingLevel={3} className="text-xl!">
+            <SectionHeading headingLevel={3} className="text-lg! md:text-xl!">
               We give you the ability to focus on your family and your business.
             </SectionHeading>
           </hgroup>
-          <Button theme="primary">View All Services</Button>
+          <Button theme="primary" className="mt-8 hidden gap-2 xl:flex">
+            View All Services <FaArrowRight className="-rotate-45 text-white" />
+          </Button>
         </div>
 
-        <p className="my-4">
+        <p className="my-4 hidden text-center md:block md:text-left">
           As our new client, American Global Security will offer you security
           guard services along with a complimentary on-site security evaluation.
           Our security guard services have won the trust of LA, California’s
@@ -88,6 +91,13 @@ const SecurityGuardServicesSection = () => {
 
       <Container>
         <ServicesSlider services={data} />
+
+        <Button
+          theme="primary"
+          className="mx-auto mt-4 flex w-max gap-2 xl:hidden"
+        >
+          View All Services <FaArrowRight className="-rotate-45 text-white" />
+        </Button>
       </Container>
     </section>
   )

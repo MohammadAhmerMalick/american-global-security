@@ -21,7 +21,7 @@ const links = [
 const NavLink = ({ name, link }: { name: string; link: string }) => {
   return (
     <li>
-      <Link href={link} className="px-2 py-1">
+      <Link href={link} className="px-2 py-1 font-medium text-black">
         {name}
       </Link>
     </li>
@@ -37,8 +37,8 @@ const Header = () => {
   return (
     <header
       className={classnames(
-        'duration-300',
-        offset > 100 ? 'bg-white/90 py-2 md:py-1' : 'bg-white py-2'
+        'border-primary shadow-primary/5 fixed top-0 left-0 z-40 mx-auto w-full shadow-lg backdrop-blur-sm duration-300',
+        offset > 100 ? 'bg-white/90 py-2 md:py-1' : 'bg-white py-4'
       )}
     >
       <Container className="py-0! font-normal">
@@ -51,7 +51,7 @@ const Header = () => {
               src="https://cdn-hgnnl.nitrocdn.com/YGkiZkJkaEiaIKxAeASAcKxQDUAEWNoj/assets/images/optimized/rev-a78c886/americanglobalsecurity.com/wp-content/uploads/2023/04/LOGO-AGS.webp"
               className={classnames(
                 'h-full w-full object-contain duration-300',
-                offset > 100 ? 'max-w-28' : 'max-w-28 md:max-w-40'
+                offset > 100 ? 'max-w-28' : 'max-w-28 md:max-w-48'
               )}
             />
           </Link>

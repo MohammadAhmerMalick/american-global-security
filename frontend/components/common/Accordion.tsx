@@ -32,7 +32,7 @@ const Accordion = ({
           isExpanded ? 'text-primary' : 'text-black'
         )}
       >
-        <span className="flex items-center justify-between">
+        <span className="flex items-center justify-between gap-4">
           {heading}
           <span className="bg-primary rounded-md p-2 text-white">
             {isExpanded ? <FaMinus /> : <FaPlus />}

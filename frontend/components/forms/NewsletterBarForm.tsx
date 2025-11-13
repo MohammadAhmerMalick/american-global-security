@@ -1,7 +1,6 @@
 'use client'
 
-import { Form } from 'react-aria-components'
-import { type FormEvent, useState } from 'react'
+import { useState } from 'react'
 import { MdOutlineNotificationsActive } from 'react-icons/md'
 
 import { classnames } from '@/utils'
@@ -19,10 +18,6 @@ const NewsletterBarForm = ({
 }: NewsletterBarFormProps) => {
   const [email, setEmail] = useState('')
 
-  const submitNewsletterForm = async (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault()
-  }
-
   return (
     <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
       <div className="text-center md:text-left">
@@ -35,10 +30,7 @@ const NewsletterBarForm = ({
         </p>
       </div>
 
-      <Form
-        className="shadow-primary/20 flex rounded-lg shadow"
-        onSubmit={submitNewsletterForm}
-      >
+      <div className="shadow-primary/20 flex rounded-lg shadow">
         <InputField
           isRequired
           type="email"
@@ -57,7 +49,7 @@ const NewsletterBarForm = ({
         >
           <MdOutlineNotificationsActive /> Subscribe
         </Button>
-      </Form>
+      </div>
     </div>
   )
 }

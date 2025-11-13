@@ -1,4 +1,4 @@
-import { GiPoliceOfficerHead } from 'react-icons/gi'
+import { FaArrowRight } from 'react-icons/fa'
 
 import Button from '@/components/common/Button'
 import Container from '@/components/common/Container'
@@ -51,22 +51,31 @@ const data = [
 
 const BlogsSection = () => {
   return (
-    <section className="bg-primary-light py-12">
+    <section className="bg-primary-light py-6 md:md:py-12">
       <Container>
-        <div className="flex items-center justify-between gap-4">
+        <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
           <hgroup className="space-y-1">
             <SectionHeading>Our Latest Blogs</SectionHeading>
-            <SectionHeading headingLevel={3} className="text-xl!">
+            <SectionHeading headingLevel={3} className="text-lg! md:text-xl!">
               Stay updated with the latest Blogs
             </SectionHeading>
           </hgroup>
-          <Button theme="primary">View All Blogs</Button>
+          <Button theme="primary" className="mt-8 hidden gap-2 xl:flex">
+            View All Blogs <FaArrowRight className="-rotate-45 text-white" />
+          </Button>
         </div>
       </Container>
 
       <Container>
         <BlogsSlider blogs={data} />
       </Container>
+
+      <Button
+        theme="primary"
+        className="mx-auto mt-4 flex w-max gap-2 xl:hidden"
+      >
+        View All Blogs <FaArrowRight className="-rotate-45 text-white" />
+      </Button>
     </section>
   )
 }

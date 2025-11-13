@@ -35,9 +35,9 @@ const data = [
 
 const FaqsSection = () => {
   return (
-    <section>
-      <Container className="grid grid-cols-[600px_auto] gap-8">
-        <div className="space-y-4">
+    <section className="py-6 md:py-12">
+      <Container className="grid gap-8 xl:grid-cols-[600px_auto]">
+        <div className="space-y-4 text-center xl:text-left">
           <SectionHeading>Everything you want to know about AGS</SectionHeading>
           <p>
             American Global Security provides 24/7 security guard services to a
@@ -45,11 +45,15 @@ const FaqsSection = () => {
             from and are equipped to provide a specialized security solution for
             each industry.
           </p>
-          <Button theme="primary" className="mt-8">
+          <Button theme="primary" className="mt-8 hidden gap-2 xl:flex">
             View All FAQs <FaArrowRight className="-rotate-45 text-white" />
           </Button>
         </div>
         <FaqsListingBlock data={data} />
+
+        <Button theme="primary" className="mx-auto flex w-max gap-2 xl:hidden">
+          View All FAQs <FaArrowRight className="-rotate-45 text-white" />
+        </Button>
       </Container>
     </section>
   )
